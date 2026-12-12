@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:21:10+00:00",
+  "generated_at": "2026-12-12T12:29:01+00:00",
   "campaigns": [
     "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
     "250804_UAC3.0_New_N_13-65+_N_05_iOS_TW_Google_ROAS_10%_VO3.0_\u542b\u91d1_\u624b\u64cd",
@@ -10380,7 +10380,7 @@
     {
       "date": "2026-12-04",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 136,
+      "af_installs": 137,
       "google_installs": 168,
       "mkt_installs": 89,
       "spend": 60047.0
@@ -10412,10 +10412,10 @@
     {
       "date": "2026-12-05",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 168,
-      "google_installs": 149,
+      "af_installs": 169,
+      "google_installs": 150,
       "mkt_installs": 106,
-      "spend": 69776.0
+      "spend": 69775.0
     },
     {
       "date": "2026-12-05",
@@ -10439,15 +10439,15 @@
       "af_installs": 21,
       "google_installs": 32,
       "mkt_installs": 17,
-      "spend": 6493.0
+      "spend": 6490.0
     },
     {
       "date": "2026-12-06",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 135,
-      "google_installs": 152,
+      "af_installs": 137,
+      "google_installs": 153,
       "mkt_installs": 96,
-      "spend": 72024.0
+      "spend": 72022.0
     },
     {
       "date": "2026-12-06",
@@ -10460,7 +10460,7 @@
     {
       "date": "2026-12-06",
       "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 28,
+      "af_installs": 29,
       "google_installs": 29,
       "mkt_installs": 21,
       "spend": 16508.0
@@ -10476,15 +10476,15 @@
     {
       "date": "2026-12-07",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 89,
+      "af_installs": 103,
       "google_installs": 133,
       "mkt_installs": 86,
-      "spend": 60040.0
+      "spend": 60033.0
     },
     {
       "date": "2026-12-07",
       "campaign": "250804_UAC3.0_New_N_13-65+_N_05_iOS_TW_Google_ROAS_10%_VO3.0_\u542b\u91d1_\u624b\u64cd",
-      "af_installs": 4,
+      "af_installs": 6,
       "google_installs": 15,
       "mkt_installs": 3,
       "spend": 5451.0
@@ -10492,7 +10492,7 @@
     {
       "date": "2026-12-07",
       "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 17,
+      "af_installs": 21,
       "google_installs": 31,
       "mkt_installs": 17,
       "spend": 14000.0
@@ -10500,7 +10500,7 @@
     {
       "date": "2026-12-07",
       "campaign": "260302_UAC_New_N_13-65+_N_05_iOS_HK_Google_CPI_180_MAI1.0_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 18,
+      "af_installs": 20,
       "google_installs": 23,
       "mkt_installs": 18,
       "spend": 5913.0
@@ -10508,10 +10508,10 @@
     {
       "date": "2026-12-08",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 80,
-      "google_installs": 122,
+      "af_installs": 84,
+      "google_installs": 132,
       "mkt_installs": 80,
-      "spend": 63891.0
+      "spend": 63887.0
     },
     {
       "date": "2026-12-08",
@@ -10525,31 +10525,31 @@
       "date": "2026-12-08",
       "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 22,
-      "google_installs": 37,
+      "google_installs": 44,
       "mkt_installs": 22,
       "spend": 14832.0
     },
     {
       "date": "2026-12-08",
       "campaign": "260302_UAC_New_N_13-65+_N_05_iOS_HK_Google_CPI_180_MAI1.0_\u5b89\u88dd_\u624b\u64cd",
-      "af_installs": 16,
-      "google_installs": 24,
+      "af_installs": 17,
+      "google_installs": 26,
       "mkt_installs": 16,
-      "spend": 5276.0
+      "spend": 5275.0
     },
     {
       "date": "2026-12-09",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 66,
-      "google_installs": 62,
+      "google_installs": 137,
       "mkt_installs": 66,
-      "spend": 62017.0
+      "spend": 62007.0
     },
     {
       "date": "2026-12-09",
       "campaign": "250804_UAC3.0_New_N_13-65+_N_05_iOS_TW_Google_ROAS_10%_VO3.0_\u542b\u91d1_\u624b\u64cd",
       "af_installs": 1,
-      "google_installs": 12,
+      "google_installs": 14,
       "mkt_installs": 1,
       "spend": 4921.0
     },
@@ -10557,17 +10557,49 @@
       "date": "2026-12-09",
       "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 18,
-      "google_installs": 15,
+      "google_installs": 46,
       "mkt_installs": 18,
-      "spend": 14798.0
+      "spend": 14797.0
     },
     {
       "date": "2026-12-09",
       "campaign": "260302_UAC_New_N_13-65+_N_05_iOS_HK_Google_CPI_180_MAI1.0_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 11,
-      "google_installs": 9,
+      "google_installs": 18,
       "mkt_installs": 11,
       "spend": 5318.0
+    },
+    {
+      "date": "2026-12-10",
+      "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
+      "af_installs": 74,
+      "google_installs": 119,
+      "mkt_installs": 74,
+      "spend": 64042.0
+    },
+    {
+      "date": "2026-12-10",
+      "campaign": "250804_UAC3.0_New_N_13-65+_N_05_iOS_TW_Google_ROAS_10%_VO3.0_\u542b\u91d1_\u624b\u64cd",
+      "af_installs": 2,
+      "google_installs": 18,
+      "mkt_installs": 2,
+      "spend": 4877.0
+    },
+    {
+      "date": "2026-12-10",
+      "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
+      "af_installs": 20,
+      "google_installs": 37,
+      "mkt_installs": 20,
+      "spend": 14510.0
+    },
+    {
+      "date": "2026-12-10",
+      "campaign": "260302_UAC_New_N_13-65+_N_05_iOS_HK_Google_CPI_180_MAI1.0_\u5b89\u88dd_\u624b\u64cd",
+      "af_installs": 10,
+      "google_installs": 15,
+      "mkt_installs": 10,
+      "spend": 5438.0
     }
   ],
   "sdk_log": [
