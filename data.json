@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:50:39+00:00",
+  "generated_at": "2026-12-22T06:19:22+00:00",
   "campaigns": [
     "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
     "250804_UAC3.0_New_N_13-65+_N_05_iOS_TW_Google_ROAS_10%_VO3.0_\u542b\u91d1_\u624b\u64cd",
@@ -10735,7 +10735,7 @@
       "af_installs": 105,
       "google_installs": 120,
       "mkt_installs": 65,
-      "spend": 67165.0
+      "spend": 67164.0
     },
     {
       "date": "2026-12-15",
@@ -10799,7 +10799,7 @@
       "af_installs": 87,
       "google_installs": 144,
       "mkt_installs": 78,
-      "spend": 64103.0
+      "spend": 64097.0
     },
     {
       "date": "2026-12-17",
@@ -10823,7 +10823,7 @@
       "af_installs": 17,
       "google_installs": 23,
       "mkt_installs": 16,
-      "spend": 5533.0
+      "spend": 5532.0
     },
     {
       "date": "2026-12-18",
@@ -10831,7 +10831,7 @@
       "af_installs": 73,
       "google_installs": 144,
       "mkt_installs": 73,
-      "spend": 62039.0
+      "spend": 62035.0
     },
     {
       "date": "2026-12-18",
@@ -10861,9 +10861,9 @@
       "date": "2026-12-19",
       "campaign": "211105_UAC_New_N_13-65+_N_05_iOS_TW_Google_CPI_370_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 97,
-      "google_installs": 156,
+      "google_installs": 182,
       "mkt_installs": 97,
-      "spend": 72048.0
+      "spend": 72044.0
     },
     {
       "date": "2026-12-19",
@@ -10877,7 +10877,7 @@
       "date": "2026-12-19",
       "campaign": "250814_UAC2.0_New_N_13-65+_N_05_iOS_TW_Google_CPI_220_\u5b89\u88dd_\u624b\u64cd",
       "af_installs": 10,
-      "google_installs": 35,
+      "google_installs": 43,
       "mkt_installs": 10,
       "spend": 15015.0
     },
